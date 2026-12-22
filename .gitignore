@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# downloaded CT scans and test pictures (re-create: py -m src.ct3d.download,
+# py -m src.evaluation.build_dataset)
+datasets/
+
+# results the app and the scripts write
+output/

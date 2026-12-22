@@ -1,0 +1,12 @@
+numpy
+opencv-python
+matplotlib
+scikit-image
+scikit-learn
+PyQt6
+scipy
+pydicom
+nibabel
+pyvista
+pyvistaqt
+kagglehub
